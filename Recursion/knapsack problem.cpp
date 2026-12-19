@@ -17,5 +17,4 @@ int weight[] ={10,20,30};
 int W = 50;
 int n=3;
 cout<<knapsack(value,weight,W,n)<<endl;
-    return 0;
-}
+    return 0; }

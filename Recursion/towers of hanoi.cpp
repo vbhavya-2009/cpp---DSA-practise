@@ -12,5 +12,4 @@ cout <<"Move disk "<<n<<" from "<<source<<" to "<<destination<<endl;
 Towers_of_Hanoi(helper,source,destination,n-1);
 }
 int main() {
-    Towers_of_Hanoi('A','B','C',4);
-}
+    Towers_of_Hanoi('A','B','C',4); }

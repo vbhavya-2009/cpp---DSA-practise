@@ -10,8 +10,7 @@ string shift_x_to_end(string str){
         return ans + str[0];
     }
     else{
-        return str[0]+ans;
-    }
+        return str[0]+ans;  }
 }
 int main() {
     string str = "axbxc";

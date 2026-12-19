@@ -8,5 +8,4 @@ int pairing(int n){
 }
 int main() {
 cout<<pairing(4)<<endl;
-    return 0;
-}
+    return 0; }

@@ -9,5 +9,4 @@ int fac(int n){
     }
 int main() {
     cout<<fac(5)<<endl;
-    return 0;
-}
+    return 0; }

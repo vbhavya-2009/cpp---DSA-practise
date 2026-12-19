@@ -11,6 +11,7 @@ void printFromStart(const string &s, int start, int end) {
     // Increase the ending index
     printFromStart(s, start, end + 1); }
 // Changes the starting index
+
 void printSubstrings(const string &s, int start) {
     // Base condition
     if (start == s.length())
@@ -19,6 +20,7 @@ void printSubstrings(const string &s, int start) {
     printFromStart(s, start, start);
     // Move to the next starting index
     printSubstrings(s, start + 1); }
+    
 int main() {
     string s = "abc";
     printSubstrings(s, 0);

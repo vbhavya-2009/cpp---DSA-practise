@@ -8,5 +8,4 @@ return tilingways(n-1) + tilingways(n-2);
 }
 int main() {
     cout<<tilingways(4)<<endl;
-    return 0;
-}
+    return 0; }

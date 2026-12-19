@@ -1,21 +1,18 @@
-#include <iostream>
-#include <string>
+#include<iostream>
 using namespace std;
-string removeDuplicates(string str) {
-    // Base case
-    if (str.length() <= 1) {
-        return str;
-    }
-    // Recursive call
-    string ans = removeDuplicates(str.substr(1));
-    // Check whether the first character is repeated
-    if (str[0] == ans[0]) {
-        return ans;
-    }
-    return str[0] + ans;
+string rem_dup(string str){
+if(str.length() <= 1){
+    return str;
+}
+string ans = rem_dup(str.substr(1));
+if(str[0] == ans[0]){
+    return ans;
+}
+return str[0] + ans;
 }
 int main() {
     string str;
-    cin >> str;
-    cout << removeDuplicates(str);
-    return 0; }
+    cin>>str;
+    cout<< rem_dup(str) <<endl;
+    return 0;
+}

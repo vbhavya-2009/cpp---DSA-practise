@@ -3,8 +3,7 @@
 using namespace std;
 void reverse(string str){
 if(str.length() == 0){
-    return ;
-}
+    return ; }
 string a = str.substr(1);
 reverse(a);
 cout<<str[0];

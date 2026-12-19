@@ -6,6 +6,7 @@ bool isSorted(int arr[], int n, int index) {
     }
     if (arr[index] > arr[index + 1]) {
         return false;
+    
     }
     return isSorted(arr, n, index + 1);
 }

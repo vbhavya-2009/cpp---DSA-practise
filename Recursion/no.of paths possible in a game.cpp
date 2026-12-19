@@ -8,12 +8,11 @@ int countpath(int st,int end){
         return 0;
     }
     int count = 0;
-    for(int i=1;i<=6;i++){
+    for(int i=1;i<=6;i++){ //dice game - 6 possibilities
         count += countpath(st+i,end);
     }
     return count;
 }
 int main() {
     cout<<countpath(0,3)<<endl;
-    return 0;
-}
+    return 0; }
