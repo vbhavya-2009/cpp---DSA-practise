@@ -1,50 +1,32 @@
-
 #include<iostream>
 using namespace std;
-
 int main() {
-
-    int arr[] = {4, 2, 2, 8, 3, 3, 1};
-
-    int n = sizeof(arr) / sizeof(arr[0]);
-
-    // Find maximum element
-    int max = arr[0];
-
-    for(int i = 1; i < n; i++) {
-        if(arr[i] > max) {
-            max = arr[i];
-        }
+    int n;
+    cin>>n;
+    int arr[n];
+    for(int i=0;i<n;i++){
+        cin>>arr[i];
     }
-
-    // Create count array
-    int *count = new int[max + 1]();
-
-    // Count frequency of elements
-    for(int i = 0; i < n; i++) {
+    int maxm =  arr[0];
+    for(int i=0;i<n;i++){
+        maxm = max(maxm,arr[i]);
+    }
+    int *count = new int[maxm+1];
+    for(int i=0;i<n;i++){
         count[arr[i]]++;
     }
-
-    // Construct sorted array
-    int k = 0;
-
-    for(int i = 0; i <= max; i++) {
-
-        while(count[i] > 0) {
+    int k=0;
+    for(int i=0;i<=maxm;i++){
+        while(count[i]>0){
             arr[k] = i;
             k++;
             count[i]--;
         }
     }
-
-    // Print sorted array
-    cout << "Sorted array: ";
-
-    for(int i = 0; i < n; i++) {
-        cout << arr[i] << " ";
+    cout<<"Soln array : "<<endl;
+    for(int i=0;i<n;i++){
+        cout<<arr[i]<<" ";
     }
-
+    cout<<endl;
     delete[] count;
-
-    return 0;
-}
+    return 0; }
