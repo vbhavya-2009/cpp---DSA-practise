@@ -25,16 +25,21 @@ using namespace std;
         gender = a.gender;
       }
 
-       void printinfo(){
-       cout<<"enter the name :"<<endl;
-       cin>>name;
-       cout<<"enter the age"<<endl;
-       cin>>age;
-       cout<<"enter the gender"<<endl;
-       cin>>gender;
-       cout<<endl;
-        }
+      ~ student(){
+        cout<<"Destructor called"<<endl;
+      } // Destructor
+
+      //  void printinfo(){
+      //  cout<<"enter the name :"<<endl;
+      //  cin>>name;
+      //  cout<<"enter the age"<<endl;
+      //  cin>>age;
+      //  cout<<"enter the gender"<<endl;
+      //  cin>>gender;
+      //  cout<<endl;
+      //   }
     };
+
     int main() {
     //     student arr[3];
     //     string s;

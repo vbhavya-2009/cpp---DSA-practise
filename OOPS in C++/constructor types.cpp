@@ -24,16 +24,15 @@ using namespace std;
         age = a.age;
         gender = a.gender;
       }
-
-       void printinfo(){
-       cout<<"enter the name :"<<endl;
-       cin>>name;
-       cout<<"enter the age"<<endl;
-       cin>>age;
-       cout<<"enter the gender"<<endl;
-       cin>>gender;
-       cout<<endl;
-        }
+      //  void printinfo(){
+      //  cout<<"enter the name :"<<endl;
+      //  cin>>name;
+      //  cout<<"enter the age"<<endl;
+      //  cin>>age;
+      //  cout<<"enter the gender"<<endl;
+      //  cin>>gender;
+      //  cout<<endl;
+      //   }
     };
     int main() {
     //     student arr[3];
