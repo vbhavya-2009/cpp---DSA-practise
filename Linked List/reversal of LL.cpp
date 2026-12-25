@@ -24,7 +24,7 @@ void InsertAtTail(node* &head,int val){
     }
     temp->next =n;
 }
-
+// iterative
 node* reverse(node* head){
     node *curr=head, *prev =NULL, *nxt;
     while(curr != NULL){
@@ -36,7 +36,7 @@ node* reverse(node* head){
     }
     return prev;
 }
-
+// recursive
 node* reverseRecursive(node* head){
     if(head->next == NULL || head == NULL){
         return head;
