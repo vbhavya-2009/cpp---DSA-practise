@@ -51,13 +51,42 @@ void display(node* head){
     cout<<endl;
 }
 
+void deleteHead(node* &head){
+    node* temp = head;
+    int len =1;
+    while(temp->next!=head){
+        temp = temp->next;
+        len++;
+    }
+    node* todelete = head;
+    temp->next = head->next;
+    delete todelete;
+    head = head->next;
+}
+
+void deleteNode(node* &head,int pos){
+    if(pos == 1){
+        deleteHead(head);
+    }
+    node*temp = head;
+    int count=1;
+    while(count!=pos-1){
+        temp= temp->next;
+        count++;
+    }
+    node* todelete = temp->next;
+    temp->next=temp->next->next;
+    delete todelete;
+}
+
 int main() {
     node* head =NULL;
-    InsertAtTail(head,1);
     InsertAtTail(head,2);
     InsertAtTail(head,3);
-    display(head);
-    InsertAtHead(head,5);
+    InsertAtTail(head,4);
+    InsertAtTail(head,5);
+    InsertAtHead(head,1);
+    deleteNode(head,4);
     display(head);
     return 0;
 }
